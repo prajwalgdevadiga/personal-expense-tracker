@@ -1,0 +1,8 @@
+# Personal Expense Tracker - dependencies
+#
+# Everything except the charts runs on the Python standard library alone
+# (csv, datetime, calendar, collections, argparse, pathlib, unittest).
+#
+# Install with:  pip install -r requirements.txt
+
+matplotlib>=3.5
