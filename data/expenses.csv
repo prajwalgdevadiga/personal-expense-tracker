@@ -1,0 +1,213 @@
+id,date,category,amount,payment,note
+1,2026-03-01,Rent,11126.75,NetBanking,Monthly room rent
+2,2026-03-01,Entertainment,870.72,Card,Gaming top-up
+3,2026-03-01,Entertainment,392.35,Wallet,Bowling with friends
+4,2026-03-02,Food,91.02,Cash,Chai and samosa
+5,2026-03-02,Food,278.27,UPI,Coffee
+6,2026-03-04,Food,288.19,Card,Late night snack
+7,2026-03-04,Transport,208.38,UPI,Cab share
+8,2026-03-05,Shopping,634.11,Card,Running shoes
+9,2026-03-06,Transport,306.94,UPI,Petrol
+10,2026-03-08,Food,121.92,Card,Chai and samosa
+11,2026-03-11,Entertainment,1089.94,Wallet,Bowling with friends
+12,2026-03-12,Food,95.59,Card,Chai and samosa
+13,2026-03-12,Shopping,2821.07,UPI,Running shoes
+14,2026-03-14,Food,132.36,Cash,Team dinner
+15,2026-03-14,Groceries,1825.84,Card,Fruits
+16,2026-03-14,Transport,38.35,UPI,Bus pass
+17,2026-03-15,Bills,934.89,UPI,Mobile recharge
+18,2026-03-16,Transport,284.46,UPI,Metro card top-up
+19,2026-03-19,Food,79.90,Card,Late night snack
+20,2026-03-19,Food,289.76,UPI,Late night snack
+21,2026-03-19,Food,80.54,UPI,Street food
+22,2026-03-19,Groceries,868.09,Card,Milk and eggs
+23,2026-03-19,Transport,318.90,Cash,Cab share
+24,2026-03-21,Food,114.87,UPI,Weekend brunch
+25,2026-03-21,Health,1726.54,Card,Eye checkup
+26,2026-03-23,Transport,154.69,Cash,Bus pass
+27,2026-03-23,Transport,168.01,Cash,Metro card top-up
+28,2026-03-24,Groceries,1166.44,UPI,Weekly vegetables
+29,2026-03-24,Transport,286.12,Cash,Cab share
+30,2026-03-25,Education,4706.44,NetBanking,Workshop fee
+31,2026-03-26,Groceries,626.17,UPI,Weekly vegetables
+32,2026-03-26,Transport,194.36,UPI,Cab share
+33,2026-03-27,Bills,985.77,Card,Broadband
+34,2026-03-30,Groceries,1175.18,Card,Supermarket run
+35,2026-03-31,Food,145.63,Card,Canteen lunch
+36,2026-03-31,Transport,196.41,UPI,Bus pass
+37,2026-04-01,Rent,11952.94,NetBanking,Monthly room rent
+38,2026-04-03,Transport,108.69,UPI,Petrol
+39,2026-04-04,Food,534.41,Cash,Team dinner
+40,2026-04-04,Transport,372.71,UPI,Petrol
+41,2026-04-05,Food,528.21,Card,Coffee
+42,2026-04-05,Transport,250.54,Cash,Parking
+43,2026-04-06,Transport,89.36,UPI,Metro card top-up
+44,2026-04-07,Food,237.64,UPI,Weekend brunch
+45,2026-04-07,Transport,153.61,Cash,Bus pass
+46,2026-04-07,Shopping,3423.70,Card,T-shirt
+47,2026-04-08,Groceries,1532.16,UPI,Supermarket run
+48,2026-04-09,Shopping,1133.77,Card,Stationery
+49,2026-04-12,Groceries,2138.67,Card,Supermarket run
+50,2026-04-13,Transport,308.97,UPI,Parking
+51,2026-04-14,Entertainment,987.63,Wallet,Concert
+52,2026-04-16,Food,108.21,Cash,Street food
+53,2026-04-16,Food,255.23,UPI,Team dinner
+54,2026-04-16,Transport,123.51,Cash,Petrol
+55,2026-04-17,Food,67.59,Card,Weekend brunch
+56,2026-04-17,Groceries,1284.55,UPI,Weekly vegetables
+57,2026-04-17,Bills,1584.54,NetBanking,Water bill
+58,2026-04-17,Health,1382.12,Cash,Doctor visit
+59,2026-04-18,Food,127.55,UPI,Chai and samosa
+60,2026-04-18,Groceries,1384.84,Card,Household supplies
+61,2026-04-18,Bills,468.97,NetBanking,Electricity bill
+62,2026-04-18,Entertainment,666.78,Wallet,Gaming top-up
+63,2026-04-20,Food,79.59,UPI,Team dinner
+64,2026-04-21,Food,221.27,UPI,Chai and samosa
+65,2026-04-21,Food,160.92,Cash,Weekend brunch
+66,2026-04-25,Education,4107.64,Card,Online course
+67,2026-04-26,Transport,383.15,Cash,Cab share
+68,2026-04-26,Transport,386.65,Cash,Petrol
+69,2026-04-27,Groceries,1095.22,UPI,Supermarket run
+70,2026-04-28,Food,142.87,Cash,Team dinner
+71,2026-04-28,Groceries,458.61,Card,Fruits
+72,2026-04-29,Transport,257.99,UPI,Petrol
+73,2026-04-29,Transport,92.62,Cash,Metro card top-up
+74,2026-04-29,Entertainment,611.94,Wallet,Bowling with friends
+75,2026-04-30,Transport,274.35,UPI,Parking
+76,2026-05-01,Rent,11451.41,NetBanking,Monthly room rent
+77,2026-05-02,Transport,379.79,UPI,Cab share
+78,2026-05-03,Transport,263.12,UPI,Metro card top-up
+79,2026-05-05,Food,164.98,UPI,Street food
+80,2026-05-06,Food,353.82,Card,Food delivery
+81,2026-05-06,Transport,191.47,UPI,Cab share
+82,2026-05-07,Groceries,1027.78,UPI,Household supplies
+83,2026-05-08,Food,139.23,UPI,Chai and samosa
+84,2026-05-08,Food,370.64,UPI,Food delivery
+85,2026-05-09,Transport,362.89,Cash,Metro card top-up
+86,2026-05-09,Bills,331.05,NetBanking,Broadband
+87,2026-05-11,Food,314.74,Card,Late night snack
+88,2026-05-11,Transport,59.86,UPI,Parking
+89,2026-05-11,Transport,414.43,Cash,Cab share
+90,2026-05-12,Groceries,318.75,Card,Rice and dal
+91,2026-05-12,Bills,1721.05,UPI,Electricity bill
+92,2026-05-12,Health,2536.19,Card,Pharmacy
+93,2026-05-13,Food,243.74,UPI,Late night snack
+94,2026-05-14,Food,89.99,Card,Coffee
+95,2026-05-15,Bills,1160.86,NetBanking,Broadband
+96,2026-05-16,Shopping,1285.56,UPI,T-shirt
+97,2026-05-17,Food,276.18,UPI,Street food
+98,2026-05-18,Food,85.25,Card,Street food
+99,2026-05-18,Transport,384.99,Cash,Parking
+100,2026-05-20,Groceries,899.16,UPI,Weekly vegetables
+101,2026-05-21,Bills,800.89,NetBanking,Broadband
+102,2026-05-21,Entertainment,598.99,Card,Bowling with friends
+103,2026-05-23,Food,236.99,Cash,Late night snack
+104,2026-05-23,Food,426.82,Cash,Late night snack
+105,2026-05-23,Groceries,315.80,Card,Fruits
+106,2026-05-23,Entertainment,453.05,UPI,Concert
+107,2026-05-24,Shopping,2278.50,Card,Stationery
+108,2026-05-24,Education,4586.54,NetBanking,Online course
+109,2026-05-25,Transport,75.57,Cash,Parking
+110,2026-05-26,Food,383.06,Card,Canteen lunch
+111,2026-05-26,Food,110.50,UPI,Weekend brunch
+112,2026-05-27,Food,245.99,Cash,Chai and samosa
+113,2026-05-27,Transport,395.50,Cash,Auto to college
+114,2026-05-27,Entertainment,1074.55,Wallet,Gaming top-up
+115,2026-05-29,Food,262.55,Card,Late night snack
+116,2026-05-30,Groceries,1935.81,UPI,Weekly vegetables
+117,2026-05-31,Transport,31.40,UPI,Cab share
+118,2026-06-01,Transport,36.00,Cash,Metro card top-up
+119,2026-06-01,Transport,236.03,UPI,Petrol
+120,2026-06-01,Rent,10755.16,NetBanking,Monthly room rent
+121,2026-06-03,Health,2120.63,Card,Gym membership
+122,2026-06-06,Food,165.18,Cash,Weekend brunch
+123,2026-06-07,Food,200.07,Cash,Chai and samosa
+124,2026-06-08,Food,235.71,UPI,Chai and samosa
+125,2026-06-09,Food,349.39,UPI,Food delivery
+126,2026-06-09,Transport,22.80,UPI,Parking
+127,2026-06-09,Shopping,3548.08,Card,Birthday gift
+128,2026-06-10,Food,281.18,UPI,Team dinner
+129,2026-06-10,Food,315.58,Card,Team dinner
+130,2026-06-11,Bills,617.32,Card,Broadband
+131,2026-06-13,Food,529.41,Cash,Late night snack
+132,2026-06-13,Transport,307.78,UPI,Parking
+133,2026-06-15,Entertainment,553.94,UPI,Bowling with friends
+134,2026-06-16,Food,153.52,Card,Late night snack
+135,2026-06-16,Entertainment,394.66,Wallet,Gaming top-up
+136,2026-06-17,Transport,44.28,Cash,Cab share
+137,2026-06-18,Food,169.76,UPI,Coffee
+138,2026-06-19,Food,67.16,UPI,Coffee
+139,2026-06-20,Bills,1123.17,NetBanking,Water bill
+140,2026-06-21,Transport,355.67,Cash,Petrol
+141,2026-06-21,Bills,527.62,Card,Mobile recharge
+142,2026-06-22,Food,376.96,Card,Food delivery
+143,2026-06-23,Food,158.66,Cash,Team dinner
+144,2026-06-23,Groceries,1734.89,UPI,Fruits
+145,2026-06-24,Transport,280.61,UPI,Parking
+146,2026-06-25,Food,170.70,Cash,Team dinner
+147,2026-06-25,Groceries,1169.30,UPI,Household supplies
+148,2026-06-26,Transport,47.15,Cash,Auto to college
+149,2026-06-27,Groceries,1556.30,Card,Household supplies
+150,2026-06-27,Education,2454.07,NetBanking,Lab manual
+151,2026-06-29,Transport,265.12,UPI,Metro card top-up
+152,2026-06-30,Transport,193.84,UPI,Parking
+153,2026-07-01,Food,122.50,Cash,Street food
+154,2026-07-01,Rent,11717.88,NetBanking,Monthly room rent
+155,2026-07-02,Groceries,2138.11,UPI,Supermarket run
+156,2026-07-02,Bills,995.88,UPI,Streaming subscription
+157,2026-07-03,Groceries,371.82,Card,Rice and dal
+158,2026-07-03,Transport,90.81,UPI,Cab share
+159,2026-07-03,Shopping,1794.31,UPI,Backpack
+160,2026-07-03,Entertainment,704.33,UPI,Movie ticket
+161,2026-07-05,Food,444.66,Cash,Team dinner
+162,2026-07-06,Transport,269.59,UPI,Auto to college
+163,2026-07-07,Food,371.68,Cash,Canteen lunch
+164,2026-07-08,Food,451.96,Cash,Weekend brunch
+165,2026-07-08,Transport,197.01,Cash,Petrol
+166,2026-07-08,Transport,164.69,UPI,Metro card top-up
+167,2026-07-08,Bills,922.86,Card,Water bill
+168,2026-07-08,Shopping,3250.74,Card,Running shoes
+169,2026-07-08,Health,1513.34,Card,Gym membership
+170,2026-07-09,Food,208.99,Cash,Food delivery
+171,2026-07-09,Groceries,1784.06,Card,Rice and dal
+172,2026-07-10,Transport,208.53,Cash,Metro card top-up
+173,2026-07-11,Food,550.95,UPI,Late night snack
+174,2026-07-11,Transport,311.15,Cash,Cab share
+175,2026-07-12,Food,244.36,Cash,Canteen lunch
+176,2026-07-13,Food,180.48,UPI,Food delivery
+177,2026-07-14,Transport,77.42,UPI,Auto to college
+178,2026-07-14,Bills,1945.96,NetBanking,Mobile recharge
+179,2026-07-16,Food,422.20,Cash,Food delivery
+180,2026-07-16,Groceries,1120.16,Card,Milk and eggs
+181,2026-07-17,Transport,369.86,Cash,Bus pass
+182,2026-07-19,Transport,393.41,UPI,Parking
+183,2026-07-20,Food,390.76,Card,Coffee
+184,2026-07-20,Groceries,1811.99,Card,Rice and dal
+185,2026-07-21,Groceries,1089.79,UPI,Household supplies
+186,2026-07-21,Education,1554.01,NetBanking,Textbook
+187,2026-07-22,Entertainment,255.36,Wallet,Weekend outing
+188,2026-07-23,Food,62.72,Card,Coffee
+189,2026-07-24,Transport,356.37,Cash,Petrol
+190,2026-07-24,Transport,224.17,Cash,Cab share
+191,2026-07-25,Food,190.66,UPI,Canteen lunch
+192,2026-07-27,Food,326.56,Card,Team dinner
+193,2026-07-28,Food,297.02,Cash,Food delivery
+194,2026-07-29,Food,103.68,Cash,Late night snack
+195,2026-07-30,Food,143.46,Card,Chai and samosa
+196,2026-08-01,Food,401.78,Cash,Weekend brunch
+197,2026-08-01,Food,192.06,Card,Food delivery
+198,2026-08-01,Rent,10666.75,NetBanking,Monthly room rent
+199,2026-08-01,Shopping,3607.63,Card,Backpack
+200,2026-08-02,Bills,1763.80,NetBanking,Water bill
+201,2026-08-02,Entertainment,400.18,Wallet,Gaming top-up
+202,2026-08-03,Food,147.85,Card,Food delivery
+203,2026-08-03,Health,2143.12,Cash,Doctor visit
+204,2026-08-07,Food,196.20,UPI,Canteen lunch
+205,2026-08-08,Food,278.09,UPI,Canteen lunch
+206,2026-08-08,Groceries,1165.81,Card,Household supplies
+207,2026-08-08,Transport,183.64,Cash,Cab share
+208,2026-08-10,Transport,278.87,UPI,Auto to college
+209,2026-08-14,Food,313.18,Cash,Canteen lunch
+210,2026-08-14,Groceries,922.17,Card,Supermarket run
+211,2026-08-16,Transport,359.05,Cash,Auto to college
+212,2026-08-17,Education,3503.74,Card,Lab manual
