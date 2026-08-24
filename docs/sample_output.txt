@@ -1,0 +1,164 @@
+
+╭────────────────────────────────────────────────────────────────────────────╮
+│ Personal Expense Tracker - guided tour                                     │
+│ everything below is produced by the same code the menu uses                │
+╰────────────────────────────────────────────────────────────────────────────╯
+ → Loaded 212 expenses worth ₹211,532.00 from data\expenses.csv.
+
+
+1. RECENT EXPENSES
+──────────────────
+   ID  DATE        CATEGORY      AMOUNT  PAID BY  NOTE              
+  ───  ──────────  ─────────  ─────────  ───────  ──────────────────
+  205  2026-08-08  Food         ₹278.09  UPI      Canteen lunch
+  206  2026-08-08  Groceries  ₹1,165.81  Card     Household supplies
+  207  2026-08-08  Transport    ₹183.64  Cash     Cab share
+  208  2026-08-10  Transport    ₹278.87  UPI      Auto to college
+  209  2026-08-14  Food         ₹313.18  Cash     Canteen lunch
+  210  2026-08-14  Groceries    ₹922.17  Card     Supermarket run
+  211  2026-08-16  Transport    ₹359.05  Cash     Auto to college
+  212  2026-08-17  Education  ₹3,503.74  Card     Lab manual
+   (showing the 8 most recent of 212 entries)
+
+   TOTAL  ₹7,004.55  across 8 entries
+
+
+SUMMARY
+────────────
+  Total spent:         ₹211,532.00
+  Entries recorded:    212
+  Average per entry:   ₹997.79
+  Median entry:        ₹356.02
+  Period covered:      2026-03-01 to 2026-08-17  (170 days, 127 with spending)
+  Average per day:     ₹1,244.31
+  Biggest expense:     ₹11,952.94  (Rent, 2026-04-01 - Monthly room rent)
+  Smallest expense:    ₹22.80  (Transport, 2026-06-09)
+  Top category:        Rent  (₹67,670.89, 32.0% of everything)
+  Categories in use:   9
+  Heaviest single day: 2026-08-01  ₹14,868.22
+
+
+SPENDING BY CATEGORY
+────────────────────
+  CATEGORY            TOTAL  SHARE  COUNT     AVERAGE  DISTRIBUTION          
+  ─────────────  ──────────  ─────  ─────  ──────────  ──────────────────────
+  Rent           ₹67,670.89  32.0%      6  ₹11,278.48  ██████████████████████
+  Groceries      ₹32,917.47  15.6%     27   ₹1,219.17  ███████████···········
+  Shopping       ₹23,777.47  11.2%     10   ₹2,377.75  ████████··············
+  Education      ₹20,912.44   9.9%      6   ₹3,485.41  ███████···············
+  Food           ₹17,101.10   8.1%     72     ₹237.52  ██████················
+  Bills          ₹15,884.63   7.5%     15   ₹1,058.98  █████·················
+  Transport      ₹12,791.64   6.0%     56     ₹228.42  ████··················
+  Health         ₹11,421.94   5.4%      6   ₹1,903.66  ████··················
+  Entertainment   ₹9,054.42   4.3%     14     ₹646.74  ███···················
+
+   TOTAL  ₹211,532.00
+
+
+MONTHLY TREND
+─────────────
+  MONTH         TOTAL  CHANGE           PCT  TREND                 
+  ───────  ──────────  ────────────  ──────  ──────────────────────
+  2026-03  ₹34,824.97  ─ first            -  ███████████████████···
+  2026-04  ₹39,479.72  ▲ ₹4,654.75    13.4%  ██████████████████████
+  2026-05  ₹39,039.44  ▼ ₹440.28      -1.1%  █████████████████████·
+  2026-06  ₹31,517.70  ▼ ₹7,521.74   -19.3%  █████████████████·····
+  2026-07  ₹40,146.25  ▲ ₹8,628.55    27.4%  ██████████████████████
+  2026-08  ₹26,523.92  ▼ ₹13,622.33  -33.9%  ███████████████·······
+
+  Months tracked: 6
+  Average month:  ₹35,255.33
+  Highest month:  2026-07 (₹40,146.25)
+
+  This month so far:   ₹26,523.92 over 17 of 31 days
+  Daily run rate:      ₹1,560.23
+  Projected month end: ₹48,367.15
+
+
+TOP 5 EXPENSES
+──────────────
+  #  DATE        CATEGORY      AMOUNT  NOTE             
+  ─  ──────────  ────────  ──────────  ─────────────────
+  1  2026-04-01  Rent      ₹11,952.94  Monthly room rent
+  2  2026-07-01  Rent      ₹11,717.88  Monthly room rent
+  3  2026-05-01  Rent      ₹11,451.41  Monthly room rent
+  4  2026-03-01  Rent      ₹11,126.75  Monthly room rent
+  5  2026-06-01  Rent      ₹10,755.16  Monthly room rent
+
+
+PAYMENT METHODS
+───────────────
+  METHOD           TOTAL  SHARE                    
+  ──────────  ──────────  ─────  ──────────────────
+  NetBanking  ₹90,151.19  42.6%  ██████████████████
+  Card        ₹60,051.89  28.4%  ████████████······
+  UPI         ₹38,600.61  18.2%  ████████··········
+  Cash        ₹16,854.92   8.0%  ███···············
+  Wallet       ₹5,873.39   2.8%  █·················
+
+
+SPENDING BY WEEKDAY
+───────────────────
+  DAY             TOTAL                      
+  ─────────  ──────────  ────────────────────
+  Monday     ₹26,571.49  ████████████········
+  Tuesday    ₹24,707.10  ███████████·········
+  Wednesday  ₹45,887.13  ████████████████████
+  Thursday   ₹19,423.87  ████████············
+  Friday     ₹24,770.95  ███████████·········
+  Saturday   ₹40,913.05  ██████████████████··
+  Sunday     ₹29,258.41  █████████████·······
+
+
+BUDGETS - 2026-08
+─────────────────
+  CATEGORY            LIMIT       SPENT       LEFT    USED                      STATUS        
+  ─────────────  ──────────  ──────────  ─────────  ──────  ──────────────────  ──────────────
+  Shopping        ₹3,000.00   ₹3,607.63   -₹607.63  120.3%  ██████████████████  OVER BUDGET
+  Rent           ₹12,000.00  ₹10,666.75  ₹1,333.25   88.9%  ████████████████··  close to limit
+  Bills           ₹3,500.00   ₹1,763.80  ₹1,736.20   50.4%  █████████·········  on track
+  Transport       ₹2,500.00     ₹821.56  ₹1,678.44   32.9%  ██████············  on track
+  Groceries       ₹7,000.00   ₹2,087.98  ₹4,912.02   29.8%  █████·············  on track
+  Food            ₹6,000.00   ₹1,529.16  ₹4,470.84   25.5%  █████·············  on track
+  Entertainment   ₹2,000.00     ₹400.18  ₹1,599.82   20.0%  ████··············  on track
+
+  Budgeted: ₹36,000.00
+  Spent:    ₹20,877.06  (58.0%)
+  Left:     ₹15,122.94
+
+   ⚠ 1 category is over budget this month.
+
+   Not covered by any budget: Education ₹3,503.74, Health ₹2,143.12
+
+ERROR HANDLING - EVERY BAD INPUT IS CAUGHT
+──────────────────────────────────────────
+  FIELD     TYPED         WHAT THE PROGRAM DOES                                                                          
+  ────────  ────────────  ───────────────────────────────────────────────────────────────────────────────────────────────
+  amount    'abc'         ✗ 'abc' is not a valid number. Example: 249.50
+  amount    '-50'         ✗ Amount cannot be negative. Enter a positive value.
+  amount    ''            ✗ Amount cannot be empty. Example: 249.50
+  amount    '1,250.50'    ✓ accepted as 1250.5
+  amount    '120+45'      ✓ accepted as 165.0
+  date      '31-02-2026'  ✗ '31-02-2026' is not a valid date. Use YYYY-MM-DD (e.g. 2026-08-17), or press Enter for today.
+  date      '2099-01-01'  ✗ 2099-01-01 is in the future. Expenses can only be recorded up to today.
+  date      'yesterday'   ✓ accepted as 2026-08-16
+  category  'Fo'          ✓ accepted as Food
+  category  '!!!'         ✗ A category must start with a letter and use only letters, digits and spaces.
+  month     '2026-13'     ✗ '2026-13' is not a valid month. Use YYYY-MM, e.g. 2026-08.
+
+   In the menu the prompt simply asks again - the program never crashes.
+
+CHARTS
+────────────
+ ✓ Saved charts\category_pie.png
+ ✓ Saved charts\category_bar.png
+ ✓ Saved charts\monthly_trend.png
+ ✓ Saved charts\weekday_bar.png
+ ✓ Saved charts\dashboard.png
+ ✓ Saved charts\cumulative_2026-08.png
+ ✓ Saved charts\budget_vs_actual.png
+
+╭────────────────────────────────────────────────────────────────────────────╮
+│ Tour complete                                                              │
+│ run 'python main.py' to use the tracker interactively                      │
+╰────────────────────────────────────────────────────────────────────────────╯
